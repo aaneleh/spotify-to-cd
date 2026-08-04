@@ -1,16 +1,23 @@
-- ✅ Solicitar ID do album
+# spotify-to-cd
 
-- 🚧 Opção de baixar playlist
+Script em node.js que recebe link de um album do spotify e faz o download de todas as suas músicas.
 
-- ✅ Pegar informações do album no spotify (https://developer.spotify.com/documentation/web-api)
+### Funcionalidades
 
-- ✅ Pesquisar pelo Artista - Nome no youtube e pegar o link (https://outlierkit.com/resources/youtube-search-api/)
+- Listar todas as músicas do album informado pelo usuário via console
+- Pesquisar músicas no youtube e baixar utilizando yt-dlp
 
-- ✅ Baixar a música (https://ostechnix.com/yt-dlp-tutorial/, https://stackabuse.com/executing-shell-commands-with-node-js/)
+- [Em desenvolvimento] Suporte para playlists
+- [Em desenvolvimento] Preencher dados da música (artista, ano, numero, album)
 
-- 🚧 Preencher todos seus dados da música (nome, artista, ano, numero, album)
+### Como usar
 
----
+- Necessário yt-dlp.exe na raiz do projeto
+- Necessário variáveis de ambiente: SPOTIFY_CLIENT_ID, SPOTIFY_CLIENT_SECRET, GOOGLE_API_KEY
 
-Necessário yt-dlp.exe na raiz do projeto
-Necessário variáveis de ambiente: SPOTIFY_CLIENT_ID, SPOTIFY_CLIENT_SECRET, GOOGLE_API_KEY
+### Documentações utilizadas
+
+- Spotify API https://developer.spotify.com/documentation/web-api
+- Youtube API Search https://outlierkit.com/resources/youtube-search-api/
+- yt-dlp https://ostechnix.com/yt-dlp-tutorial/, 
+- Node.js shell https://stackabuse.com/executing-shell-commands-with-node-js/
