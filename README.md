@@ -1,13 +1,16 @@
-- Pegar informações do album/playlist no spotify e armazenar num txt ou na execução do código mesmo
-https://developer.spotify.com/documentation/web-api
+- 🚧 Solicitar ID do album
 
-- Pesquisar pelo Artista - Nome no youtube
-https://developers.google.com/youtube/v3/docs/search/list?hl=pt-br
+- ✅ Pegar informações do album no spotify (https://developer.spotify.com/documentation/web-api)
 
-- Pegar o link e baixar
-https://ostechnix.com/yt-dlp-tutorial/
+- ✅ Pesquisar pelo Artista - Nome no youtube e pegar o link (https://outlierkit.com/resources/youtube-search-api/)
+
+- ✅ Baixar a música 
+
+- 🚧 Preencher todos seus dados da música (nome, artista, ano, numero, album) (https://ostechnix.com/yt-dlp-tutorial/)
 
 https://stackabuse.com/executing-shell-commands-with-node-js/
 https://nodejs.org/learn/command-line/accept-input-from-the-command-line-in-nodejs
 
-- Alterar o arquivo baixado para os dados corretos pegos do spotify (nome, artista, ano, numero, album)
+---
+
+Necessário yt-dlp.exe na raiz do projeto
