@@ -2,6 +2,7 @@ const { exec } = require("child_process");
 const readline = require("readline-sync");
 const axios = require('axios');
 const fs = require("fs");
+const prompts = require('prompts');
 
 require('dotenv').config()
 const CLIENT_ID = process.env.SPOTIFY_CLIENT_ID;
@@ -28,15 +29,6 @@ async function getAlbum(accessToken, albumId) {
     });
     return res.data;
 }
-
-/* async function getPlaylist(accessToken, playlistId) {
-    const res = await axios.get(`https://api.spotify.com/v1/playlists/${playlistId}?market=BR`, {
-        headers: {
-            'Authorization': `Bearer ${accessToken}`
-        }
-    });
-    return res.data;
-} */
 
 async function getYoutubeLink(trackName, artistName) {
     const response = await axios.get('https://www.googleapis.com/youtube/v3/search', {
@@ -70,15 +62,11 @@ async function downloadAudioFromYoutube(youtubeLink, albumName, trackName) {
 /************* MAIN ************/
 async function main() {
     const accessToken = await fetchToken();
-    
-    /* PLAYLIST */
-    //TODO: const PLAYLIST = await getPlaylist(accessToken, PLAYLIST_ID);
+    let tracks = [];
 
-    /* ALBUM */
     let albumLink = String(readline.question("Link do album: "));
     const ALBUM = await getAlbum(accessToken, albumLink.replace("https://open.spotify.com/intl-pt/album/", "").split("?")[0]);
 
-    let tracks = [];
     for(const track of ALBUM.tracks.items){
         tracks.push({
             artist: track.artists,
@@ -95,4 +83,35 @@ async function main() {
     }
 }
 
-main()
+main();
+
+/* //PLAYLIST 
+async function getPlaylist(accessToken, playlistId) {
+    const res = await axios.get(`https://api.spotify.com/v1/playlists/${playlistId}`, {
+        headers: {
+            'Authorization': `Bearer ${accessToken}`
+        }
+    });
+    return res.data;
+}
+
+async function main() {
+    (async () => {
+        type = await prompts({
+            type: 'select',
+            name: 'type',
+            message: 'Selecione:',
+            choices: [
+                { title: 'Album', value: 'album' },
+                { title: 'Playlist', value: 'playlist' }
+            ],
+        });
+    })();
+
+    if(type.type === 'playlist'){
+
+    } else if(type.type === 'album'){
+
+    }
+}
+*/
