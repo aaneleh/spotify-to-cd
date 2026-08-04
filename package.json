@@ -1,0 +1,19 @@
+{
+  "name": "spotify-to-cd",
+  "version": "1.0.0",
+  "description": "- Pegar informações do album/playlist no spotify e armazenar num txt ou na execução do código mesmo\r https://developer.spotify.com/documentation/web-api",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "axios": "^1.19.0",
+    "dotenv": "^17.4.2",
+    "fetch": "^1.1.0",
+    "node-fetch": "^3.3.2"
+  }
+}
