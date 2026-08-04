@@ -1,5 +1,5 @@
 # spotify-to-cd
-![Node.js version](https://img.shields.io/badge/node_js-24-green) ![GitHub commit activity](https://img.shields.io/github/commit-activity/m/aaneleh/spotify-to-cd) [![wakatime](https://wakatime.com/badge/user/63a62ebf-02b8-40ab-b01b-99f672dace05/project/04a09b83-1e69-4016-b5cc-2c080d408a13.svg)](https://wakatime.com/badge/user/63a62ebf-02b8-40ab-b01b-99f672dace05/project/04a09b83-1e69-4016-b5cc-2c080d408a13)
+![Node.js version](https://img.shields.io/badge/node_js-24-green) ![GitHub last commit](https://img.shields.io/github/last-commit/aaneleh/spotify-to-cd) [![wakatime](https://wakatime.com/badge/user/63a62ebf-02b8-40ab-b01b-99f672dace05/project/04a09b83-1e69-4016-b5cc-2c080d408a13.svg)](https://wakatime.com/badge/user/63a62ebf-02b8-40ab-b01b-99f672dace05/project/04a09b83-1e69-4016-b5cc-2c080d408a13)
 
 Script em node.js que recebe link de um album do spotify e faz o download de todas as suas músicas.
 
